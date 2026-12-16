@@ -1,0 +1,12 @@
+/* ==========================================================================
+   INCREDIBLE INDIA - PHOTO CREDITS PAGE (css/pages/photo-credits.css)
+   ========================================================================== */
+@import './common-page.css';
+
+table tr:hover {
+  background-color: rgba(232, 135, 30, 0.05);
+}
+
+table td, table th {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}

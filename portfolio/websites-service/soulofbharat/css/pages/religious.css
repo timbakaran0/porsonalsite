@@ -1,0 +1,9 @@
+/* ==========================================================================
+   INCREDIBLE INDIA - RELIGIOUS STYLES (css/pages/religious.css)
+   ========================================================================== */
+@import './common-page.css';
+
+/* Page-specific overrides for religious */
+body[data-theme='religious'] {
+  /* Accent tokens are applied via :root */
+}

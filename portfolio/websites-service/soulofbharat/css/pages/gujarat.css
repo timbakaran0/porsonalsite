@@ -1,0 +1,9 @@
+/* ==========================================================================
+   INCREDIBLE INDIA - GUJARAT STYLES (css/pages/gujarat.css)
+   ========================================================================== */
+@import './common-page.css';
+
+/* Page-specific overrides for gujarat */
+body[data-theme='gujarat'] {
+  /* Accent tokens are applied via :root */
+}

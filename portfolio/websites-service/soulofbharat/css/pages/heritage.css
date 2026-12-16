@@ -1,0 +1,10 @@
+/* ==========================================================================
+   INCREDIBLE INDIA - HERITAGE STYLES (css/pages/heritage.css)
+   ========================================================================== */
+@import './common-page.css';
+
+/* Page-specific overrides for heritage */
+/* Align hero Taj Mahal image to the top so the entire monument and dome are visible */
+.hero-interior-media img {
+  object-position: top center !important;
+}

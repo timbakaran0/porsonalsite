@@ -1,0 +1,370 @@
+India Tourism Website: Tech, Look & Feel Guide
+This document explains what we will build with, how the site will look, and how it will feel to use. It is the reference for every page we build next.
+1. The Big Idea
+Feeling: Opening the site should feel like opening a beautifully printed travel book. Big photos, warm colours, calm movement. Nothing loud, nothing crowded.
+Three words to design by: Warm. Rich. Effortless.
+Warm: colours of saffron, spice, sandstone and sunset.
+Rich: the photos do most of the talking, and every page has a big, bold image.
+Effortless: smooth scrolling, simple menus, fast loading, nothing to figure out.
+2. Technology
+We use only HTML, CSS and JavaScript, with no frameworks and no build tools. The files can be opened straight in a browser and uploaded to any free host.
+Part
+What we use
+Why
+Structure
+HTML5 with semantic tags (header, nav, main, section, article, footer)
+Good for SEO and accessibility
+Styling
+Plain CSS with CSS variables, Flexbox and Grid
+Easy to change colours and spacing in one place
+Behaviour
+Plain JavaScript (ES6 modules)
+Menu, slideshow, filter, lightbox
+Scroll effects
+IntersectionObserver (built into browsers)
+Smooth reveal animations without a library
+Animations
+CSS transitions and keyframes
+Fast and smooth, runs on the graphics chip
+Fonts
+Google Fonts
+Free, quick to load
+Icons
+Inline SVG
+Sharp at any size, no extra files
+Data
+One data.js file listing every place
+Add a place once and it appears everywhere
+Hosting
+Netlify, GitHub Pages or Vercel (free)
+Free, with HTTPS included
+Folder structure
+index.html
+pages/states (gujarat, rajasthan, kerala, himachal, goa)
+pages/categories (heritage, religious, wildlife, hill-stations, culture-festivals, food)
+pages (hidden-gems, destinations, gallery, about, contact)
+css (style.css for common styles, pages.css for page-specific styles)
+js (main.js, data.js, gallery.js)
+images (hero, states, categories, gallery)
+Rules we follow
+Real text in the HTML. Page text is written in the HTML file, not made by JavaScript, so search engines can read it. JavaScript is for movement and filtering only.
+One shared style sheet. Colours, fonts and spacing are set once in CSS variables.
+3. Colour Palette
+The palette is taken from India itself: marigold flowers, spice markets, old sandstone and the evening sky.
+Role
+Name
+Hex
+Used for
+Main accent
+Saffron
+#E8871E
+Buttons, links, highlights
+Deep base
+Midnight Indigo
+#1F2A44
+Navbar (after scroll), footer, headings
+Warm accent
+Terracotta
+#C4572F
+Hover states, small details
+Background
+Cream
+#FBF6EC
+Page background
+Soft panel
+Sand
+#F1E6D0
+Cards, alternate sections
+Fresh accent
+Peacock Teal
+#1B7F79
+Secondary buttons, tags
+Text
+Charcoal
+#2B2B2B
+Body text
+Accent colour per category
+Each category page gets its own accent, so every page has its own mood while the site stays connected.
+Page
+Accent
+Heritage
+Terracotta
+Sacred India
+Saffron
+Wild India
+Forest Green (#2F6B3A)
+Hill Stations
+Mist Blue (#4A7FA7)
+Festivals
+Magenta (#B53471)
+Food
+Chilli Red (#C0392B)
+4. Typography
+Use
+Font
+Look
+Headings (H1, H2)
+Playfair Display
+Elegant serif, like a travel magazine
+Body text, menus, buttons
+Poppins or Inter
+Clean and easy to read
+Small accents (tags, captions)
+Poppins, uppercase, wide letter spacing
+Neat and modern
+Sizes (desktop / mobile): H1 64px / 38px, H2 40px / 28px, H3 24px / 20px, body 17px / 16px. Line height 1.6 for body text.
+The "Welcome to ..." H1 sits large over the hero photo, in white with a soft shadow, so it reads clearly on any image.
+5. Layout and Spacing
+Full-width hero at the top of every page (70 to 100 percent of the screen height on the home page, about 55 percent on other pages).
+Content width: up to 1200px, centred, with plenty of space around each section (80 to 120px vertically on desktop).
+Grids: cards sit in a 3-column grid on desktop, 2 on tablet and 1 on mobile.
+Rounded corners: 14 to 18px on cards and images, which feels soft and friendly.
+Shadows: light and warm, only to lift cards off the background.
+Breakpoints: 480px, 768px, 1024px and 1280px.
+6. Page Components
+Navigation bar
+Transparent over the hero at first, so the photo shows through. After the visitor scrolls 80px it turns solid Midnight Indigo with a soft shadow. Menu: Home, States, Categories, Destinations, Gallery, About, Contact. States and Categories open dropdowns. On mobile it becomes a hamburger icon that slides a panel in from the right.
+Hero (home page)
+A full-screen slideshow of 4 to 5 of the best wide photos. Photos cross-fade every 6 seconds, and each one slowly zooms in a little (a gentle "Ken Burns" effect). The H1 and a short tagline sit on top, with two buttons: Explore Destinations and See the Gallery. A small arrow at the bottom bounces gently to invite scrolling.
+Category cards
+Tall image cards with a dark gradient at the bottom and the title in white. On hover the photo zooms in slightly and the title slides up to reveal a short line.
+State cards
+Wide cards with the state name in large serif text over a photo. A thin accent line grows under the name on hover.
+Place cards
+Image on top (4:3 shape), place name, state tag and a one-line description. Cards lift up a few pixels on hover.
+Gallery
+A masonry layout (pictures of different heights fit together like bricks). Clicking a picture opens a full-screen lightbox with next and previous arrows, a close button and a caption. Keyboard arrows and swipe gestures both work.
+Destinations page
+A search box and filter chips (by state and by category). Cards fade and rearrange smoothly as the filters change.
+Footer
+Midnight Indigo background with the site name, quick links, category links, social icons and a Made by Karan Timba credit block (full details in section 15). A thin saffron line sits above it.
+7. Animation Plan
+Movement should be gentle and meaningful. Nothing should bounce around for no reason.
+Animation
+What happens
+Duration
+Scroll reveal
+Sections and cards fade in while sliding up about 24px as they enter the screen
+700ms
+Stagger
+Cards in a grid appear one after another with a short delay between them
+100ms steps
+Hero slideshow
+Cross-fade between photos with a slow zoom
+1.2s fade, 8s zoom
+Hover on cards
+Image zooms in 6 to 8 percent, card lifts 6px
+300ms
+Buttons
+Colour fills from left to right on hover
+250ms
+Nav on scroll
+Background fades from transparent to solid
+300ms
+Dropdown menu
+Fades in and slides down 8px
+200ms
+Mobile menu
+Slides in from the right with a dim background
+350ms
+Lightbox
+Photo fades and scales up slightly on open
+300ms
+Image loading
+A soft blurred colour block, then the photo fades in
+400ms
+Hero text
+Words appear line by line on page load
+800ms
+Scroll-down arrow
+Gentle up and down bounce
+2s loop
+Easing: a smooth curve, cubic-bezier(0.22, 1, 0.36, 1), so movement starts quickly and settles softly.
+Subtle parallax: the hero photo moves slightly slower than the page as you scroll, which adds depth. It is turned off on phones to keep scrolling smooth.
+Reduced motion: if a visitor has "reduce motion" turned on in their device, all animations are switched off and content simply appears.
+8. Photo Style
+Always big. Heroes and cards use large, high-quality photos.
+Consistent shapes. Cards use 4:3 or 3:4, heroes use 16:9, so the grid looks tidy.
+Fallback. If a photo fails to load, a warm gradient block appears so the layout never breaks.
+Every image gets alt text (for example, "Stepped water reservoir at Dholavira, Gujarat").
+Light overlay on hero photos so white text is always readable.
+Format and size: WebP, hero images about 1920px wide, cards about 800px wide, under 250KB each where possible.
+Lazy loading: photos below the first screen load only when the visitor scrolls near them.
+9. Mobile Experience
+Most visitors will use phones, so we design for mobile first.
+Large tap targets (at least 44px).
+Hamburger menu with a full-height slide-in panel.
+Swipe in the gallery lightbox.
+Single-column cards with large images.
+Lighter animations and no parallax.
+Text never smaller than 16px.
+10. Accessibility
+Text and background colours keep enough contrast to be readable.
+Every interactive item can be reached and used with a keyboard, and has a visible focus outline.
+Lightbox closes with the Escape key.
+Images have alt text, and buttons and icons have clear labels.
+Heading order is kept in sequence (one H1, then H2, then H3).
+11. Speed Goals
+Pages become usable in under 2.5 seconds on a normal mobile connection.
+Only the images the visitor needs are loaded first.
+CSS and JavaScript are small and minified before launch.
+No heavy libraries.
+12. How It Should Feel: Quick Summary
+Moment
+The visitor should feel
+First load
+"Wow, what a photo."
+Scrolling
+Smooth and calm, with content gently appearing
+Browsing cards
+Curious, wanting to click the next one
+Opening the gallery
+Immersed, like flipping through a photo book
+Using the menu
+In control, nothing confusing
+Reaching the footer
+That there is always more to explore
+13. Decisions Still Open
+Site name and logo: needed for the navbar and footer.
+Light or dark mode: we start with light (cream); a dark mode can be added later.
+Tagline: for example, "Find the India that finds you."
+Photos: final hero images need to be picked from your JSON file and downloaded.
+14. Build Order
+Shared CSS (colours, fonts, spacing), navbar and footer
+Home page with hero slideshow and card sections
+One category page (Heritage) as the template for the others
+One state page (Gujarat) as the template for the others
+Gallery with lightbox and Destinations with filters
+Remaining pages, then testing on phone and desktop
+15. Footer: Made by Karan Timba
+The footer carries the maker's credit and contact details, so every visitor can find Karan Timba and the site works as a portfolio piece. It has four columns on desktop and stacks into one column on mobile.
+Column
+Contents
+Brand
+[Site Name] logo and one line: "Discover India through pictures and short stories."
+Explore
+Destinations, Gallery, Hidden Gems, About, Contact
+Categories and States
+The six category pages and the five state pages
+Made by Karan Timba
+Role line, WhatsApp, email, website and four social icons
+Maker block: exact links
+Item
+Shows
+Link
+WhatsApp
++91 94287 52122
+https://wa.me/919428752122 (opens a WhatsApp chat with a pre-filled message)
+Email
+connect@timbakaran.in
+mailto:connect@timbakaran.in
+Website
+timbakaran.in
+https://timbakaran.in
+GitHub
+Icon
+https://github.com/timbakaran0
+LinkedIn
+Icon
+https://www.linkedin.com/in/karantimba/
+Instagram
+Icon
+https://www.instagram.com/timba_karan_0077/
+X
+Icon
+https://x.com/TimbaKaran007
+Bottom bar: "© 2026 [Site Name]. Made with ♥ by Karan Timba." (the name links to timbakaran.in), then Photo credits and Back to top.
+Role line: "Digital Marketer & Web Developer". On timbakaran.in he is described as a Digital Marketing & SEO Professional and Business Administration student who is learning to code, so change this line if you prefer another title.
+How the footer looks and behaves
+Midnight Indigo background, cream text, a thin saffron line on top.
+Links turn saffron on hover, with a 250ms colour fade.
+Social icons are inline SVG circles, at least 44px wide, with aria-labels (GitHub, LinkedIn, Instagram, X).
+Links to other websites open in a new tab with rel="noopener noreferrer".
+The number shows as plain text, so scrapers can read it. If spam calls start, show only the WhatsApp button.
+Footer HTML
+<footer class='site-footer'>  <div class='footer-grid'>    <section class='footer-brand'>      <a href='/' class='footer-logo'>[Site Name]</a>      <p>Discover India through pictures and short stories.</p>    </section>    <nav class='footer-links' aria-label='Explore'>      <h3>Explore</h3>      <ul>        <li><a href='/destinations/'>Destinations</a></li>        <li><a href='/gallery/'>Gallery</a></li>        <li><a href='/hidden-gems/'>Hidden Gems</a></li>        <li><a href='/about/'>About</a></li>        <li><a href='/contact/'>Contact</a></li>      </ul>    </nav>    <!-- Same pattern for Categories and States -->    <address class='footer-maker'>      <h3>Made by Karan Timba</h3>      <p>Digital Marketer &amp; Web Developer</p>      <ul>        <li><a href='https://wa.me/919428752122?text=Hi%20Karan%2C%20I%20saw%20your%20India%20tourism%20website' target='_blank' rel='noopener noreferrer'>WhatsApp: +91 94287 52122</a></li>        <li><a href='mailto:connect@timbakaran.in'>connect@timbakaran.in</a></li>        <li><a href='https://timbakaran.in' target='_blank' rel='noopener noreferrer'>timbakaran.in</a></li>      </ul>      <div class='footer-social'>        <a href='https://github.com/timbakaran0' aria-label='GitHub' target='_blank' rel='noopener noreferrer'><!-- svg --></a>        <a href='https://www.linkedin.com/in/karantimba/' aria-label='LinkedIn' target='_blank' rel='noopener noreferrer'><!-- svg --></a>        <a href='https://www.instagram.com/timba_karan_0077/' aria-label='Instagram' target='_blank' rel='noopener noreferrer'><!-- svg --></a>        <a href='https://x.com/TimbaKaran007' aria-label='X' target='_blank' rel='noopener noreferrer'><!-- svg --></a>      </div>    </address>  </div>  <div class='footer-bottom'>    <p>&copy; 2026 [Site Name]. Made with &hearts; by <a href='https://timbakaran.in' target='_blank' rel='noopener noreferrer'>Karan Timba</a>.</p>    <a href='#top'>Back to top</a>  </div></footer>
+16. Schema (Structured Data)
+Schema is a block of hidden code on each page that tells Google what the page is about, who made it and where it sits in the site. We use JSON-LD, placed in a script tag in the head. Breadcrumb schema can show a neat trail in search results. Destination schema mainly helps search engines understand the content, not to earn a special badge.
+Which schema goes on which page
+Page
+Schema types
+Every page
+WebSite, Person (Karan Timba as creator), BreadcrumbList
+Home
+WebSite, ItemList (category and state cards)
+Category pages
+CollectionPage with an ItemList of places
+State pages
+TouristDestination with includesAttraction, plus BreadcrumbList
+Hidden Gems
+ItemList of TouristAttraction
+Destinations
+CollectionPage
+Gallery
+ImageGallery with ImageObject items
+About
+AboutPage
+Contact
+ContactPage
+Sitewide block: site and creator
+This goes in the head of every page. The Person entry is where Karan Timba's name, contact details and profiles are linked to the site.
+{  "@context": "https://schema.org",  "@graph": [    {      "@type": "WebSite",      "@id": "https://[yourdomain]/#website",      "name": "[Site Name]",      "url": "https://[yourdomain]/",      "inLanguage": "en-IN",      "creator": { "@id": "https://timbakaran.in/#karan" }    },    {      "@type": "Person",      "@id": "https://timbakaran.in/#karan",      "name": "Karan Timba",      "alternateName": "Timba Karan",      "url": "https://timbakaran.in",      "email": "connect@timbakaran.in",      "telephone": "+919428752122",      "jobTitle": "Digital Marketer & Web Developer",      "image": "https://timbakaran.in/assets/image/karan-timba.webp",      "sameAs": [        "https://timbakaran.in",        "https://github.com/timbakaran0",        "https://www.linkedin.com/in/karantimba/",        "https://www.instagram.com/timba_karan_0077/",        "https://x.com/TimbaKaran007"      ]    }  ]}
+Example for the Gujarat page
+{  "@context": "https://schema.org",  "@graph": [    {      "@type": "TouristDestination",      "name": "Gujarat",      "description": "The white desert of Kutch, Asiatic lions at Gir, ancient Dholavira and the Statue of Unity.",      "image": "https://[yourdomain]/images/states/gujarat-rann.webp",      "url": "https://[yourdomain]/gujarat/",      "containedInPlace": { "@type": "Country", "name": "India" },      "includesAttraction": [        { "@type": "TouristAttraction", "name": "Great Rann of Kutch" },        { "@type": "TouristAttraction", "name": "Gir National Park" },        { "@type": "TouristAttraction", "name": "Dholavira" },        { "@type": "TouristAttraction", "name": "Statue of Unity" }      ]    },    {      "@type": "BreadcrumbList",      "itemListElement": [        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://[yourdomain]/" },        { "@type": "ListItem", "position": 2, "name": "Gujarat", "item": "https://[yourdomain]/gujarat/" }      ]    }  ]}
+Schema rules
+The schema must match the text and photos on the page. Never add facts that visitors cannot see.
+Use one JSON-LD script per page and keep the Person details identical everywhere.
+Test every page type in Google's Rich Results Test and the Schema Markup Validator before launch.
+The phone number in the Person block is optional. Remove it if you prefer to keep it only in the footer.
+17. Technical Details
+These are the behind-the-scenes settings that decide how fast the site loads and how well search engines can read it. They follow the same approach as timbakaran.in, which already uses canonical links, index/follow robots tags and Open Graph and Twitter card tags.
+Technical checklist
+Area
+What we do
+URLs
+Clean, one folder per page, so Gujarat is /gujarat/ and not /pages/states/gujarat.html. This replaces the earlier folder plan; each page is a folder with its own index.html.
+Crawling
+robots.txt that allows everything and points to the sitemap; sitemap.xml listing all 17 pages with last-modified dates; a custom 404 page with links back to the main pages
+Hosting and HTTPS
+Netlify, GitHub Pages or Vercel with HTTPS forced; one version only (with or without www) and a redirect from the other
+Images
+WebP; hero about 1920px wide, cards about 800px; srcset and sizes so phones get small files; width and height set on every image; lazy loading on all but the first hero image
+Fonts
+Two families only (Playfair Display and Poppins); Latin subset; font-display: swap; preconnect to Google Fonts
+CSS and JS
+Minified; scripts loaded with defer; no libraries; scroll effects built with IntersectionObserver
+Caching
+Images, CSS and JS cached for a year (use version numbers in file names); HTML cached briefly
+Social sharing
+A 1200 by 630 share image for each page, so links look good on WhatsApp, LinkedIn and X
+Contact form
+A static site needs a form service (Formspree or Netlify Forms), a hidden spam-trap field and a mailto fallback to connect@timbakaran.in
+Search tools
+Google Search Console (verify the site, submit the sitemap) and one analytics tool (GA4 or a privacy-friendly option)
+Security
+rel="noopener noreferrer" on every external link; basic security headers set in the host's headers file
+Language
+lang="en-IN" on the html tag
+Speed targets
+Measure
+Target
+Largest Contentful Paint (main image shows)
+Under 2.5 seconds
+Interaction to Next Paint (response to taps and clicks)
+Under 200 milliseconds
+Cumulative Layout Shift (nothing jumps around)
+Under 0.1
+Lighthouse scores (performance, accessibility, best practices, SEO)
+90 or higher on every page type
+Head template for every page
+<head>  <meta charset='utf-8'>  <meta name='viewport' content='width=device-width, initial-scale=1'>  <title>Gujarat Tourism: Rann of Kutch, Gir Lions & Heritage</title>  <meta name='description' content='Explore Gujarat in photos: the white desert of Kutch, Gir lions, Somnath, the Statue of Unity and ancient Dholavira.'>  <link rel='canonical' href='https://[yourdomain]/gujarat/'>  <meta name='robots' content='index, follow, max-image-preview:large'>  <meta name='author' content='Karan Timba'>  <meta name='theme-color' content='#1F2A44'>  <meta property='og:type' content='website'>  <meta property='og:title' content='Gujarat Tourism: Rann of Kutch, Gir Lions & Heritage'>  <meta property='og:description' content='Explore Gujarat in photos.'>  <meta property='og:url' content='https://[yourdomain]/gujarat/'>  <meta property='og:image' content='https://[yourdomain]/images/og/gujarat.jpg'>  <meta name='twitter:card' content='summary_large_image'>  <link rel='icon' href='/favicon.svg' type='image/svg+xml'>  <link rel='preconnect' href='https://fonts.googleapis.com'>  <link rel='preconnect' href='https://fonts.gstatic.com' crossorigin>  <link rel='stylesheet' href='/css/style.css'>  <script defer src='/js/main.js'></script>  <!-- JSON-LD schema from section 16 goes here --></head>
+Before launch
+☐ Run Lighthouse on one page of each type (home, category, state, gallery, contact)
+☐ Test all schema in the Rich Results Test
+☐ Check every title and meta description is unique
+☐ Check every image has alt text and a set width and height
+☐ Click every footer link, including WhatsApp, email and all four social icons
+☐ Check robots.txt, sitemap.xml and the 404 page open correctly
+☐ Preview a shared link on WhatsApp to check the share image and title
+☐ Test on a real phone, not only on a desktop browser
+☐ Submit the sitemap in Google Search Console

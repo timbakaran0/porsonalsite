@@ -1,0 +1,9 @@
+/* ==========================================================================
+   INCREDIBLE INDIA - RAJASTHAN STYLES (css/pages/rajasthan.css)
+   ========================================================================== */
+@import './common-page.css';
+
+/* Page-specific overrides for rajasthan */
+body[data-theme='rajasthan'] {
+  /* Accent tokens are applied via :root */
+}

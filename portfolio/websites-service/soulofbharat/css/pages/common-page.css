@@ -1,0 +1,313 @@
+/* ==========================================================================
+   INCREDIBLE INDIA - COMMON PAGE STYLES (css/pages/common-page.css)
+   Shared styles for category, state, and feature interior pages
+   ========================================================================== */
+
+/* 1. INTERIOR PAGE HERO */
+.hero-interior {
+  position: relative;
+  min-height: 52vh;
+  min-height: clamp(380px, 50vh, 520px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--white);
+  overflow: hidden;
+  padding: 100px 20px 60px;
+  background-color: var(--indigo);
+}
+
+.hero-interior-media {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.hero-interior-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-interior-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(15, 22, 38, 0.92) 0%, rgba(15, 22, 38, 0.55) 50%, rgba(15, 22, 38, 0.4) 100%);
+  z-index: 1;
+}
+
+.hero-interior-content {
+  position: relative;
+  z-index: 2;
+  max-width: 840px;
+  margin: 0 auto;
+}
+
+.hero-breadcrumb-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--sand);
+  margin-bottom: 18px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.hero-breadcrumb-pill a {
+  color: var(--white);
+  transition: color 150ms ease;
+}
+
+.hero-breadcrumb-pill a:hover {
+  color: var(--saffron);
+}
+
+.hero-interior-content h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  color: var(--white);
+  margin-bottom: 16px;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.hero-interior-content .hero-intro-text {
+  font-size: clamp(1.05rem, 1.8vw, 1.2rem);
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.92);
+  max-width: 720px;
+  margin: 0 auto;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* 2. CULTURAL SECTION ORNAMENTS */
+.section-cultural-ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.ornament-line {
+  width: 44px;
+  height: 2px;
+  background: linear-gradient(to right, transparent, var(--accent, var(--saffron)));
+}
+
+.ornament-line.right {
+  background: linear-gradient(to left, transparent, var(--accent, var(--saffron)));
+}
+
+.ornament-symbol {
+  color: var(--accent, var(--saffron));
+  font-size: 1.1rem;
+}
+
+/* 3. CONTENT SECTIONS & PHOTO BANDS */
+.interior-section {
+  padding: clamp(48px, 7vw, 88px) 0;
+}
+
+.interior-section:nth-of-type(even) {
+  background-color: var(--sand);
+}
+
+.section-text-block {
+  max-width: 820px;
+  margin: 0 auto 36px;
+  text-align: center;
+}
+
+.section-text-block h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+  margin-bottom: 16px;
+  color: var(--indigo);
+}
+
+.section-text-block p {
+  font-size: 1.08rem;
+  line-height: 1.7;
+  color: #444;
+}
+
+/* 3-Photo Band Grid */
+.photo-band-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.photo-band-item {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(31, 42, 68, 0.1);
+  background: var(--white);
+  border: 1px solid rgba(232, 135, 30, 0.12);
+  transition: transform 300ms ease, box-shadow 300ms ease;
+  cursor: pointer;
+}
+
+.photo-band-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 36px rgba(31, 42, 68, 0.18);
+}
+
+.photo-band-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.photo-band-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 500ms ease;
+}
+
+.photo-band-item:hover .photo-band-media img {
+  transform: scale(1.06);
+}
+
+.photo-band-caption {
+  padding: 14px 18px;
+  font-size: 0.88rem;
+  color: #555;
+  line-height: 1.4;
+  background: var(--white);
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+@media (max-width: 900px) {
+  .photo-band-3 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .photo-band-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 4. MORE PHOTOS MASONRY GRID */
+.more-photos-section {
+  padding: clamp(56px, 8vw, 100px) 0;
+  background-color: var(--cream);
+}
+
+.masonry-columns {
+  column-count: 3;
+  column-gap: 24px;
+  margin-top: 36px;
+}
+
+.masonry-tile {
+  break-inside: avoid;
+  margin-bottom: 24px;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 6px 20px rgba(31, 42, 68, 0.08);
+  background: var(--white);
+  border: 1px solid rgba(232, 135, 30, 0.12);
+  transition: transform 300ms ease, box-shadow 300ms ease;
+  cursor: pointer;
+}
+
+.masonry-tile:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(31, 42, 68, 0.16);
+}
+
+.masonry-tile img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.masonry-tile-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(to top, rgba(20, 26, 42, 0.85) 0%, transparent 100%);
+  color: var(--white);
+  font-size: 0.84rem;
+  opacity: 0;
+  transition: opacity 250ms ease;
+}
+
+.masonry-tile:hover .masonry-tile-overlay {
+  opacity: 1;
+}
+
+@media (max-width: 900px) {
+  .masonry-columns {
+    column-count: 2;
+    column-gap: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .masonry-columns {
+    column-count: 1;
+  }
+}
+
+/* 5. RELATED DESTINATIONS CHIPS */
+.related-nav-section {
+  padding: 48px 0;
+  background-color: var(--sand);
+  text-align: center;
+  border-top: 1px solid rgba(232, 135, 30, 0.15);
+}
+
+.related-nav-section h3 {
+  font-size: 1.15rem;
+  color: var(--indigo);
+  margin-bottom: 20px;
+}
+
+.related-chips-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.related-chip {
+  padding: 8px 20px;
+  background: var(--white);
+  border: 1px solid rgba(31, 42, 68, 0.15);
+  border-radius: 30px;
+  color: var(--indigo);
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease, transform 200ms ease;
+}
+
+.related-chip:hover {
+  background: var(--saffron);
+  border-color: var(--saffron);
+  color: var(--indigo);
+  transform: translateY(-2px);
+}

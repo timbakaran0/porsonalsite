@@ -1,0 +1,212 @@
+India Tourism Website: Page Content
+Ready-to-use text for all 17 pages. Each page has a title tag, meta description, H1, intro and sections (### headings are the H2s on the page). Replace [Site Name] with your brand name.
+1. Home (index.html)
+Title tag: India Tourism: Beautiful Places, Culture & Hidden Gems
+Meta description: Discover India in pictures: heritage forts, sacred temples, wild forests, hill stations, festivals and food. Start exploring places you will never forget.
+H1: Welcome to India
+A land of snow peaks and golden deserts, of ancient cities and busy bazaars, of temple bells at dawn and festival lights at night. India is not one place. It is hundreds of them, and this is where you start finding yours.
+Explore India Your Way
+Heritage: forts, palaces and ancient cities that still stand.
+Sacred India: temples, ghats and holy places across every faith.
+Wild India: tigers, lions, rhinos and forests.
+Hill Stations: tea gardens, misty valleys and snow.
+Festivals & Culture: colour, music, dance and craft.
+Food: street snacks, royal feasts and regional favourites.
+Five States to Start With
+Gujarat for white deserts and Asiatic lions. Rajasthan for forts and golden sands. Kerala for backwaters and tea hills. Himachal for the mountains. Goa for beaches and old churches.
+India in Pictures
+Sometimes one photo says it all. Browse our gallery and see India the way it feels.
+Places Most People Miss
+Beyond the famous names, India hides river islands, quiet valleys and cliff-top forts. Take a look at our hidden gems.
+2. Heritage (heritage.html)
+Title tag: Heritage Places in India: Forts, Palaces & Ancient Cities
+Meta description: Explore India's heritage: the Taj Mahal, Hampi, Khajuraho, royal forts and the ancient city of Dholavira. See photos and stories of places that shaped a nation.
+H1: Welcome to India's Heritage
+India's past is not locked in museums. It stands in red sandstone walls, carved temple pillars and cities planned thousands of years ago. Here are some of the places where history feels close enough to touch.
+Monuments of Love and Power
+The Taj Mahal in Agra glows white at sunrise. The Red Fort in Delhi still watches over the old city. In Rajasthan, Mehrangarh in Jodhpur rises straight from the cliff, and Amber Fort in Jaipur climbs a hill of golden stone.
+Stone That Tells Stories
+At Hampi, giant boulders surround the ruins of the Vijayanagara empire. Khajuraho's temples are covered in detailed carvings. The Konark Sun Temple is built as a chariot for the sun god, and the caves of Ajanta and Ellora hold paintings and sculptures carved into rock.
+One of the World's Oldest Cities
+In Gujarat's Kutch region, Dholavira is the ruin of a city built about 4,500 years ago, listed as a UNESCO World Heritage Site. Its stone-built walls and large water reservoirs show how well its people planned. Nearby Lothal is known for its ancient dockyard.
+Why Heritage Travel?
+Because here you can walk through places that have seen empires rise and fall, and you will remember them long after the trip.
+3. Religious Places (religious.html)
+Title tag: Famous Temples & Holy Places in India | [Site Name]
+Meta description: From Varanasi's ghats to the Golden Temple, Somnath and Bodh Gaya, explore India's most sacred places and the stories of faith behind them.
+H1: Welcome to Sacred India
+India is the birthplace of Hinduism, Buddhism, Jainism and Sikhism, and home to people of every faith. Everywhere you go, there is a temple bell, a call to prayer, a chant or a quiet shrine.
+Rivers and Ghats
+Varanasi lies on the banks of the Ganga, and every evening the ghats come alive with lamps and the Ganga Aarti. Rishikesh, in the foothills of the Himalayas, is known for yoga and spiritual retreats.
+Temples of Stone and Gold
+The Golden Temple (Harmandir Sahib) in Amritsar shines over its sacred pool. Somnath in Gujarat is one of the twelve Jyotirlingas of Shiva. The Meenakshi Temple in Madurai is covered in thousands of colourful sculptures.
+Many Faiths, One Land
+Bodh Gaya is where the Buddha is said to have found enlightenment. Ajmer Sharif draws visitors of all faiths. The Basilica of Bom Jesus in Goa holds the remains of St Francis Xavier, and Jain temples like Palitana in Gujarat sit on top of hills.
+A Quiet Note
+Many of these are living places of worship. Dress modestly, remove your shoes where asked and ask before taking photos.
+4. Nature & Wildlife (wildlife.html)
+Title tag: Wildlife & Nature in India: National Parks & Landscapes
+Meta description: See India's wild side: tigers in Ranthambore, Asiatic lions in Gir, rhinos in Kaziranga, the Sundarbans and the Valley of Flowers. Photos and stories inside.
+H1: Welcome to Wild India
+India has deserts, rainforests, mangrove swamps, grasslands and high Himalayan meadows, and animals that live nowhere else on earth. Here is a first look at its wild side.
+Big Cats
+Ranthambore in Rajasthan is famous for tigers that roam among old fort ruins. Jim Corbett in Uttarakhand was India's first national park. Gir in Gujarat is the only place in the world where Asiatic lions still live in the wild.
+Giants and Rare Animals
+Kaziranga in Assam is home to most of the world's one-horned rhinos. Periyar in Kerala is known for elephants and its boat rides on a quiet lake.
+Wild Landscapes
+The Sundarbans is a vast mangrove forest where tigers swim between islands. The Valley of Flowers in Uttarakhand fills with blossoms in the monsoon. The white salt desert of the Rann of Kutch turns the horizon into a sheet of white.
+Respect the Wild
+Stay on marked paths, keep your distance from animals and choose guides and parks that protect nature.
+5. Hill Stations (hill-stations.html)
+Title tag: Hill Stations in India: Beautiful Mountain Escapes
+Meta description: Misty tea gardens, snow-capped peaks and colonial-era towns: explore India's best-loved hill stations from Munnar to Darjeeling, Shimla to Gangtok.
+H1: Welcome to the Hills of India
+When the plains get hot, India looks up. Its hill stations sit among pine forests, tea gardens and views that go on for miles.
+Tea Gardens and Green Hills
+Munnar in Kerala is covered in rolling tea plantations. Darjeeling in West Bengal is famous for its tea and its view of Kanchenjunga. Ooty and Coorg in the south are cool, green and quiet.
+Snow and Mountain Views
+Shimla and Manali in Himachal Pradesh bring pine forests and winter snow. Mussoorie looks out over the Himalayan foothills. Gangtok in Sikkim sits among monasteries and mountain views.
+A Slower Pace
+Hill towns invite you to slow down: a cup of chai, a walk through the mist, a sunset over the ridges.
+6. Culture & Festivals (culture-festivals.html)
+Title tag: Festivals of India: Holi, Diwali, Pushkar & More
+Meta description: See India's most colourful festivals and cultural traditions: Holi, Diwali, Pushkar Fair, Rann Utsav, classical dance and handmade crafts, in photos.
+H1: Welcome to India's Festivals
+India has a festival for almost every season, and the whole country joins in with colour, music and food.
+Festivals of Colour and Light
+Holi fills the streets with coloured powder every spring. Diwali lights up homes and cities with lamps in autumn. Navratri in Gujarat means nine nights of Garba dancing.
+Fairs and Gatherings
+The Pushkar Camel Fair in Rajasthan brings camels, traders and musicians together. The Kumbh Mela is one of the largest gatherings of people in the world. In Gujarat, the sky fills with kites at the Uttarayan Kite Festival, and the Rann Utsav celebrates the white desert with music and craft.
+Dance, Music and Craft
+Kathak, Bharatanatyam and Kathakali are only a few of India's classical dance forms. Block-printed cloth, hand-woven silk and carved wood show the skill of local artists in every region.
+7. Food (food.html)
+Title tag: Famous Indian Food: Street Snacks & Regional Dishes
+Meta description: Explore India's food by region: street snacks, thalis, biryani, dosa, sweets and Gujarati favourites, with photos to make you hungry.
+H1: Welcome to India's Kitchen
+Indian food changes every few hundred kilometres. Spices, grains, sweets and cooking styles are different in every state.
+Street Food
+Chaat in Delhi, vada pav in Mumbai, and pani puri almost everywhere: street snacks are the quickest way to taste India.
+Regional Favourites
+Dosa and idli in the south, biryani in Hyderabad, fish curry in Goa and Kerala, rich curries in Punjab. In Gujarat, a thali brings dhokla, thepla, khichdi and sweet and savoury dishes together on one plate.
+Sweets and Chai
+Rasgulla, jalebi, gulab jamun and kheer are made for celebrations. A glass of masala chai fits any time of day.
+8. Gujarat (gujarat.html)
+Title tag: Gujarat Tourism: Rann of Kutch, Gir Lions & Heritage
+Meta description: Explore Gujarat in photos: the white desert of Kutch, Gir's Asiatic lions, Somnath, the Statue of Unity, Rani ki Vav and the ancient city of Dholavira.
+H1: Welcome to Gujarat
+Gujarat is a state of surprises. A white desert that glows under the moon, the last wild lions of Asia, a 182-metre statue, and a city that was already planned 4,500 years ago.
+The White Desert
+The Great Rann of Kutch is a vast salt flat that turns white under the sun and silver under the moon. The Rann Utsav, held in the cooler months, adds music, craft and colour.
+Lions, Temples and Stepwells
+Gir National Park is the only wild home of Asiatic lions. Somnath and Dwarka are two of India's best-known pilgrimage sites. Rani ki Vav in Patan is a stepwell carved like an upside-down temple and listed by UNESCO. The Modhera Sun Temple is built so that the first rays of sun fall on its sanctum.
+Ancient Cities
+Dholavira, a UNESCO World Heritage Site in Kutch, and Lothal, with its ancient dockyard, belong to the Indus Valley (Harappan) civilisation, one of the world's oldest.
+Colour, Craft and Food
+Kites over the sky in January, Garba nights at Navratri, embroidered textiles from Kutch and a thali full of dhokla and thepla: Gujarat knows how to celebrate.
+9. Rajasthan (rajasthan.html)
+Title tag: Rajasthan Tourism: Forts, Palaces & Golden Deserts
+Meta description: Explore Rajasthan in photos: Jaipur's Hawa Mahal, Jodhpur's blue city, Udaipur's lakes, Jaisalmer's golden fort and tigers at Ranthambore.
+H1: Welcome to Rajasthan
+The Land of Kings is where India looks like the postcards: palaces on lakes, forts on hills and camels walking across golden dunes.
+The Colour Cities
+Jaipur, the Pink City, is home to the Hawa Mahal and Amber Fort. Jodhpur's blue houses lie beneath Mehrangarh Fort. Udaipur's white palaces float on its lakes.
+Desert and Dunes
+Jaisalmer's golden fort rises from the Thar Desert. At sunset, the dunes turn orange and the sky fills with stars.
+Wild Rajasthan
+Ranthambore National Park is one of the best places to see tigers, with a fort in the middle of the forest.
+Fairs and Folk Culture
+The Pushkar Camel Fair, folk music, puppets, block prints and mirror work make Rajasthan a place of colour all year.
+10. Kerala (kerala.html)
+Title tag: Kerala Tourism: Backwaters, Tea Hills & Beaches
+Meta description: Explore Kerala in photos: Alleppey backwaters, Munnar's tea gardens, Kochi's fishing nets, Periyar wildlife and Kathakali dance.
+H1: Welcome to Kerala
+Called God's Own Country, Kerala is green from the hills to the sea. Palm-fringed backwaters, spice gardens and slow, friendly days.
+Backwaters
+The canals and lakes of Alleppey and Kumarakom are best seen from a houseboat or a small canoe, with villages, birds and rice fields on either side.
+Hills and Wildlife
+Munnar's tea plantations roll across the hills. Periyar National Park is home to elephants, and a boat ride on its lake is a highlight.
+Coast and Culture
+Kochi's Chinese fishing nets have been a landmark for centuries. Varkala's cliff-top beach looks out on the Arabian Sea. Kathakali dancers in dramatic make-up tell stories from old epics, and Onam brings flower carpets and feasts.
+11. Himachal Pradesh (himachal.html)
+Title tag: Himachal Pradesh Tourism: Mountains, Valleys & Snow
+Meta description: Explore Himachal in photos: Shimla, Manali, Dharamshala, Spiti Valley and the Parvati Valley. Snow peaks, pine forests and mountain monasteries.
+H1: Welcome to Himachal Pradesh
+Himachal is India's mountain home: deep valleys, apple orchards, pine forests and peaks that stay white for much of the year.
+Hill Towns
+Shimla was once the summer capital of British India and still has its colonial buildings and Mall Road. Manali sits among deodar forests and snowfields. Dharamshala and McLeod Ganj are home to Tibetan culture and mountain views.
+Valleys and High Deserts
+The Parvati Valley, with villages like Kasol, is popular with backpackers. Spiti, high and cold, is a desert of rock, snow and monasteries such as Key Gompa.
+Faith in the Mountains
+The wooden Hadimba Temple in Manali stands among cedar trees, and Buddhist monasteries sit on cliffs across the region.
+12. Goa (goa.html)
+Title tag: Goa Tourism: Beaches, Old Churches & Seafood
+Meta description: Explore Goa in photos: golden beaches, Portuguese-era churches in Old Goa, Dudhsagar Falls, spice farms and Goan seafood.
+H1: Welcome to Goa
+Goa is India's smallest state with a big personality: sandy beaches, whitewashed churches, coconut groves and a relaxed pace of life.
+Beaches
+From lively stretches like Baga to quieter ones like Palolem in the south, Goa's coastline has a beach for every mood.
+Old Goa and Portuguese Heritage
+The churches of Old Goa, including the Basilica of Bom Jesus, are listed as UNESCO World Heritage. In towns like Panjim, colourful old houses line the narrow streets.
+Nature and Flavours
+Dudhsagar Falls plunges down the forested hills on the Goa-Karnataka border. Goan cooking mixes coconut, spice and seafood, with Portuguese touches. The Carnival brings parades and music to the streets every year.
+13. Hidden Gems (hidden-gems.html)
+Title tag: Hidden Gems of India: 8 Offbeat Places Few Know
+Meta description: Beyond the famous names: Majuli, Ziro Valley, Tawang, Spiti, Dzukou Valley and more. Discover India's quiet, lesser-known places in photos.
+H1: Welcome to India's Hidden Gems
+For every famous place in India, there are ten you have probably never heard of. These are places where the crowds have not arrived yet.
+Majuli, Assam
+A large river island in the Brahmaputra, home to villages, monasteries and a slow way of life.
+Ziro Valley, Arunachal Pradesh
+Green rice fields, bamboo houses and the Apatani tribe, in a valley wrapped in pine hills.
+Tawang, Arunachal Pradesh
+A high mountain town with one of India's largest monasteries, surrounded by snow peaks.
+Spiti Valley, Himachal Pradesh
+A high-altitude cold desert of bare mountains, white villages and ancient monasteries.
+Dzukou Valley, Nagaland
+Rolling green hills and seasonal flowers on the border of Nagaland and Manipur.
+Chopta, Uttarakhand
+Meadows and forests near Tungnath, often called the Mini Switzerland of India.
+Tirthan Valley, Himachal Pradesh
+A quiet river valley of orchards and forests, close to the Great Himalayan National Park.
+Bhainsrorgarh, Rajasthan
+A fort on a cliff above the Chambal River, away from the usual Rajasthan crowds.
+14. Destinations (destinations.html)
+Title tag: All Destinations in India: Search & Filter by Theme
+Meta description: Browse every place on our site. Filter by state or theme and find heritage sites, temples, wildlife parks, hill stations and festivals across India.
+H1: Welcome to India's Destinations
+Every place from our pages in one list. Search by name, or filter by state or theme to find somewhere new.
+Page elements: search box, filter by state, filter by category, photo cards (name, state, one-line description).
+Empty-result text: No places match your search. Try another name or clear the filters.
+15. Gallery (gallery.html)
+Title tag: India Photo Gallery: Beautiful Pictures of India
+Meta description: A photo gallery of India: forts, temples, beaches, mountains, festivals and food. Click any picture to see it larger.
+H1: Welcome to India in Pictures
+India is easiest to understand through pictures. Click any photo to see it larger.
+Sections to group photos under
+Forts and Palaces
+Temples and Holy Places
+Mountains and Hills
+Beaches and Backwaters
+Wildlife
+Festivals and Colours
+Food and Markets
+Short intro line for each section: one sentence (for example, "Forts and Palaces: stone walls built to last for centuries").
+16. About (about.html)
+Title tag: About [Site Name]: Inspiring Travel Across India
+Meta description: Learn about [Site Name], a website made to inspire people to discover India's places, culture, food and festivals through pictures and stories.
+H1: Welcome to [Site Name]
+[Site Name] was created to show India the way it deserves to be seen: through pictures and short stories. We cover heritage, sacred places, wildlife, hill stations, festivals and food, along with a growing set of state guides.
+What We Believe
+India is too big and too varied to be summed up in a single trip. We hope each page gives you a reason to look closer.
+Where We Start
+We began with Gujarat, Rajasthan, Kerala, Himachal Pradesh and Goa, and we plan to add more states over time.
+A Note on Our Pictures
+Photos are shown for illustration and credit belongs to their photographers. If you own a picture and would like it credited or removed, please contact us.
+17. Contact (contact.html)
+Title tag: Contact [Site Name]: Suggestions & Photo Credits
+Meta description: Get in touch with [Site Name] to suggest a place, share a photo, report a mistake or ask about photo credits.
+H1: Welcome, Let's Talk About India
+Have a place we should add, a correction, or a photo to share? We would love to hear from you.
+Form fields: Name, Email, Subject (Suggest a place / Photo credit or removal / Report a mistake / Other), Message, Send button.
+Success message: Thank you! Your message has been sent. We will get back to you soon.
+Other details: [Your email address] and links to your social profiles.

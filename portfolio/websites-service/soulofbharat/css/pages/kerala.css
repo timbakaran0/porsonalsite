@@ -1,0 +1,9 @@
+/* ==========================================================================
+   INCREDIBLE INDIA - KERALA STYLES (css/pages/kerala.css)
+   ========================================================================== */
+@import './common-page.css';
+
+/* Page-specific overrides for kerala */
+body[data-theme='kerala'] {
+  /* Accent tokens are applied via :root */
+}

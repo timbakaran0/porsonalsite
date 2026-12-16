@@ -1,0 +1,8 @@
+# Robots.txt for timbakaran.in
+User-agent: *
+Allow: /
+Disallow: /r.pdf
+Disallow: /gift/
+Disallow: /gift
+
+Sitemap: https://timbakaran.in/sitemap.xml

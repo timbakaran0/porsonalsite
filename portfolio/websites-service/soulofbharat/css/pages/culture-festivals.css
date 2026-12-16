@@ -1,0 +1,9 @@
+/* ==========================================================================
+   INCREDIBLE INDIA - CULTURE FESTIVALS STYLES (css/pages/culture-festivals.css)
+   ========================================================================== */
+@import './common-page.css';
+
+/* Page-specific overrides for culture-festivals */
+body[data-theme='culture-festivals'] {
+  /* Accent tokens are applied via :root */
+}

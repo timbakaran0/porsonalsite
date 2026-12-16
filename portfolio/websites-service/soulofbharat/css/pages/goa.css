@@ -1,0 +1,9 @@
+/* ==========================================================================
+   INCREDIBLE INDIA - GOA STYLES (css/pages/goa.css)
+   ========================================================================== */
+@import './common-page.css';
+
+/* Page-specific overrides for goa */
+body[data-theme='goa'] {
+  /* Accent tokens are applied via :root */
+}

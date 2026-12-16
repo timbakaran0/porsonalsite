@@ -1,0 +1,10 @@
+/* ==========================================================================
+   INCREDIBLE INDIA - HIMACHAL STYLES (css/pages/himachal.css)
+   ========================================================================== */
+@import './common-page.css';
+
+/* Page-specific overrides for himachal */
+/* Align hero mountain image to the top so the entire peak is visible */
+.hero-interior-media img {
+  object-position: top center !important;
+}

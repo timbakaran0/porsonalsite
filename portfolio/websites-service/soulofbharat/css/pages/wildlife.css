@@ -1,0 +1,9 @@
+/* ==========================================================================
+   INCREDIBLE INDIA - WILDLIFE STYLES (css/pages/wildlife.css)
+   ========================================================================== */
+@import './common-page.css';
+
+/* Page-specific overrides for wildlife */
+body[data-theme='wildlife'] {
+  /* Accent tokens are applied via :root */
+}

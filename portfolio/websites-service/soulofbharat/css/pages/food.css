@@ -1,0 +1,9 @@
+/* ==========================================================================
+   INCREDIBLE INDIA - FOOD STYLES (css/pages/food.css)
+   ========================================================================== */
+@import './common-page.css';
+
+/* Page-specific overrides for food */
+body[data-theme='food'] {
+  /* Accent tokens are applied via :root */
+}
