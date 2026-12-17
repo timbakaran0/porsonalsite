@@ -4,24 +4,24 @@
 
 ## Core Pages
 - [Home](https://timbakaran.in/): Overview of freelance digital marketing services, featured work, and direct contact options.
-- [Services](https://timbakaran.in/services.html): Detailed scope across SEO & Local Presence (Google Business Profile, IndiaMART, technical SEO), Paid Advertising (Meta, Google, LinkedIn, AI Ads), Social Media Management, and custom website development.
-- [Portfolio Hub](https://timbakaran.in/portfolio.html): Central hub linking to channel-specific work across SEO, Paid Ads, Social Media, and live web demos.
-- [About](https://timbakaran.in/about.html): Background and 1-on-1 freelance approach of Karan Timba.
-- [Certificates](https://timbakaran.in/certificates.html): Verified certifications in digital marketing, SEO, inbound marketing, and AI tools.
+- [Services](https://timbakaran.in/services/): Detailed scope across SEO & Local Presence (Google Business Profile, IndiaMART, technical SEO), Paid Advertising (Meta, Google, LinkedIn, AI Ads), Social Media Management, and custom website development.
+- [Portfolio Hub](https://timbakaran.in/portfolio/): Central hub linking to channel-specific work across SEO, Paid Ads, Social Media, and live web demos.
+- [About](https://timbakaran.in/about/): Background and 1-on-1 freelance approach of Karan Timba.
+- [Certificates](https://timbakaran.in/certificates/): Verified certifications in digital marketing, SEO, inbound marketing, and AI tools.
 - [Connect](https://timbakaran.in/connect/): Direct project inquiry form, email (connect@timbakaran.in), and phone/WhatsApp (+91 9428752122).
 
 ## Portfolio Channels
-- [SEO & Local Presence Audits](https://timbakaran.in/portfolio/seo.html): Independent technical crawl audits and PageSpeed analyses for Trendz Jewellery and Kiran Furniture.
-- [Paid Advertising Case Studies](https://timbakaran.in/portfolio/paid-ads.html): Meta Ads Manager case studies for International CORE and Pixel Up Designs.
-- [Social Media Creative Portfolio](https://timbakaran.in/portfolio/social-media.html): Client post creatives for LeadGridd CRM, International CORE (ICAT), and Kiran Furniture.
-- [Website Development Showcase](https://timbakaran.in/portfolio/website.html): Custom HTML/CSS/JS website builds featuring Soul of Bharat and Core Alignment Academy (ICAT37).
+- [SEO & Local Presence Audits](https://timbakaran.in/portfolio/seo/): Independent technical crawl audits and PageSpeed analyses for Trendz Jewellery and Kiran Furniture.
+- [Paid Advertising Case Studies](https://timbakaran.in/portfolio/paid-ads/): Meta Ads Manager case studies for International CORE and Pixel Up Designs.
+- [Social Media Creative Portfolio](https://timbakaran.in/portfolio/social-media/): Client post creatives for LeadGridd CRM, International CORE (ICAT), and Kiran Furniture.
+- [Website Development Showcase](https://timbakaran.in/portfolio/website/): Custom HTML/CSS/JS website builds featuring Soul of Bharat and Core Alignment Academy (ICAT37).
 - [Soul of Bharat Demo](https://timbakaran.in/portfolio/websites-service/soulofbharat/): Multi-page cultural & heritage tourism showcase website.
 - [Core Alignment Academy (ICAT37) Demo](https://timbakaran.in/portfolio/websites-service/icat37/): Multi-page coaching and courses showcase website.
 
 ## Articles & Guides
-- [All Blogs](https://timbakaran.in/all-blogs.html): Index of digital marketing and SEO articles.
-- [SEO vs. Social Media: The Ultimate Guide for Small Businesses](https://timbakaran.in/blogs/seo-vs-social-media.html): Search intent vs. content discovery and practical channel allocation.
-- [How to Conduct a Competitor Analysis for Free](https://timbakaran.in/blogs/free-competitor-analysis-strategies.html): Step-by-step competitor research workflow using free tools.
+- [All Blogs](https://timbakaran.in/all-blogs/): Index of digital marketing and SEO articles.
+- [SEO vs. Social Media: The Ultimate Guide for Small Businesses](https://timbakaran.in/blogs/seo-vs-social-media/): Search intent vs. content discovery and practical channel allocation.
+- [How to Conduct a Competitor Analysis for Free](https://timbakaran.in/blogs/free-competitor-analysis-strategies/): Step-by-step competitor research workflow using free tools.
 
 ## Direct Contact
 - Email: connect@timbakaran.in

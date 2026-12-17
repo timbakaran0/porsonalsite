@@ -1,0 +1,13 @@
+/* ==========================================================================
+   INCREDIBLE INDIA - ABOUT PAGE (css/pages/about.css)
+   ========================================================================== */
+@import './common-page.css';
+
+.about-card {
+  transition: transform 250ms ease, box-shadow 250ms ease;
+}
+
+.about-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(31, 42, 68, 0.1);
+}

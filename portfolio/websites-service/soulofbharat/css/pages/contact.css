@@ -71,14 +71,27 @@
   box-shadow: 0 12px 36px rgba(31, 42, 68, 0.08);
 }
 
-.contact-avatar {
-  width: 104px;
-  height: 104px;
+.contact-avatar-wrap {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4px;
   border-radius: 50%;
-  object-fit: cover;
-  border: 3px solid var(--white);
   background-color: #d10d0d;
   box-shadow: 0 4px 16px rgba(209, 13, 13, 0.25);
+  margin-bottom: 18px;
+}
+
+.contact-avatar {
+  display: block;
+  width: 104px;
+  height: 104px;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 15%;
+  border: 3px solid var(--white);
+  background-color: #d10d0d;
 }
 
 .contact-creator-name {

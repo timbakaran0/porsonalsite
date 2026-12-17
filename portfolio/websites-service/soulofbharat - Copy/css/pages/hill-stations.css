@@ -1,0 +1,9 @@
+/* ==========================================================================
+   INCREDIBLE INDIA - HILL STATIONS STYLES (css/pages/hill-stations.css)
+   ========================================================================== */
+@import './common-page.css';
+
+/* Page-specific overrides for hill-stations */
+body[data-theme='hill-stations'] {
+  /* Accent tokens are applied via :root */
+}

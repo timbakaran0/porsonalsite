@@ -1,0 +1,843 @@
+/* ==========================================================================
+   INCREDIBLE INDIA - HOME PAGE STYLES (css/pages/home.css)
+   Ultra-modern, cultural Indian aesthetics, glassmorphism, animations
+   ========================================================================== */
+
+/* 1. KEYFRAME ANIMATIONS & GRAPHIC TRICKS */
+@keyframes mandalaSpin {
+  0% { transform: translate(-50%, -50%) rotate(0deg); }
+  100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+@keyframes radarPulse {
+  0% { transform: scale(1); opacity: 0.9; }
+  50% { transform: scale(2.2); opacity: 0; }
+  100% { transform: scale(1); opacity: 0; }
+}
+
+@keyframes floatSoft {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes shimmerSweep {
+  0% { transform: translateX(-100%) rotate(25deg); }
+  100% { transform: translateX(200%) rotate(25deg); }
+}
+
+@keyframes goldGlow {
+  0%, 100% { filter: drop-shadow(0 0 12px rgba(232, 135, 30, 0.4)); }
+  50% { filter: drop-shadow(0 0 24px rgba(243, 156, 18, 0.75)); }
+}
+
+/* 2. HERO SECTION ENHANCEMENTS */
+.hero-home {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 100px 20px 80px;
+}
+
+/* Hero Slideshow Base Styles */
+.hero-slideshow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.hero-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 1.2s cubic-bezier(0.22, 1, 0.36, 1), visibility 1.2s;
+  overflow: hidden;
+}
+
+.hero-slide.is-active {
+  opacity: 1;
+  visibility: visible;
+  z-index: 1;
+}
+
+.hero-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1);
+  transition: transform 8s ease-out;
+}
+
+.hero-slide.is-active img {
+  transform: scale(1.08);
+}
+
+/* Slideshow navigation dots */
+.hero-dots {
+  position: absolute;
+  bottom: 76px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 40;
+  pointer-events: auto;
+}
+
+.hero-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.45);
+  border: 2px solid transparent;
+  cursor: pointer;
+  padding: 0;
+  transition: background-color 250ms ease, transform 250ms ease, width 250ms ease;
+}
+
+.hero-dot:hover,
+.hero-dot:focus-visible {
+  background-color: var(--white);
+  transform: scale(1.2);
+}
+
+.hero-dot.is-active {
+  background-color: var(--saffron);
+  width: 28px;
+  border-radius: 8px;
+}
+
+/* Rotating Cultural Mandala Watermark */
+.hero-mandala-bg {
+  position: absolute;
+  top: 48%;
+  left: 50%;
+  width: min(850px, 120vw);
+  height: min(850px, 120vw);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.14;
+  animation: mandalaSpin 120s linear infinite;
+  mix-blend-mode: screen;
+}
+
+/* Ambient Color Glow Orbs */
+.hero-glow-orb-1 {
+  position: absolute;
+  top: 15%;
+  right: 10%;
+  width: 320px;
+  height: 320px;
+  background: radial-gradient(circle, rgba(232, 135, 30, 0.35) 0%, rgba(232, 135, 30, 0) 70%);
+  border-radius: 50%;
+  filter: blur(40px);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-glow-orb-2 {
+  position: absolute;
+  bottom: 20%;
+  left: 8%;
+  width: 280px;
+  height: 280px;
+  background: radial-gradient(circle, rgba(27, 127, 121, 0.35) 0%, rgba(27, 127, 121, 0) 70%);
+  border-radius: 50%;
+  filter: blur(40px);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Hero Content Styling */
+.hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Cultural Namaste Badge */
+.hero-cultural-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 20px;
+  background: rgba(31, 42, 68, 0.65);
+  border: 1px solid rgba(232, 135, 30, 0.5);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 30px;
+  color: var(--sand);
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  animation: floatSoft 5s ease-in-out infinite;
+}
+
+.hero-cultural-badge .badge-icon {
+  color: var(--saffron);
+  font-size: 1rem;
+}
+
+.hero-title {
+  font-family: var(--font-heading);
+  font-size: clamp(2.6rem, 6.5vw, 4.8rem);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--white);
+  margin-bottom: 16px;
+  text-shadow: 0 4px 28px rgba(0, 0, 0, 0.6);
+  letter-spacing: -0.01em;
+}
+
+.hero-title .title-accent {
+  background: linear-gradient(135deg, #FFF 20%, #F1E6D0 60%, #E8871E 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.hero-tagline {
+  font-family: var(--font-body);
+  font-size: clamp(1.2rem, 2.5vw, 1.65rem);
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 20px;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
+}
+
+.hero-desc {
+  max-width: 680px;
+  margin: 0 auto 36px;
+  font-size: clamp(1rem, 1.8vw, 1.12rem);
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.92);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+/* Live Floating Landmark Badge */
+.hero-landmark-pill {
+  position: absolute;
+  top: 96px;
+  right: 28px;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 18px;
+  background: rgba(15, 22, 38, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-radius: 40px;
+  color: var(--white);
+  font-size: 0.82rem;
+  font-weight: 500;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  transition: opacity 400ms ease, transform 400ms ease;
+}
+
+.landmark-pulse-dot {
+  position: relative;
+  width: 9px;
+  height: 9px;
+  background-color: var(--saffron);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.landmark-pulse-dot::before {
+  content: '';
+  position: absolute;
+  top: -3px;
+  left: -3px;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background-color: var(--saffron);
+  opacity: 0.7;
+  animation: radarPulse 2s infinite ease-out;
+}
+
+@media (max-width: 768px) {
+  .hero.hero-home {
+    height: auto !important;
+    min-height: 100svh;
+    padding-top: 105px !important;
+    padding-bottom: 60px !important;
+    justify-content: flex-start !important;
+  }
+  .hero-landmark-pill {
+    position: static;
+    margin: 0 auto 16px;
+    font-size: 0.75rem;
+    padding: 6px 14px;
+    display: inline-flex;
+  }
+}
+
+/* Hero Action Buttons */
+.hero-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+
+/* 3. CULTURAL STATS RIBBON */
+.stats-ribbon {
+  position: relative;
+  z-index: 10;
+  margin-top: -44px;
+  padding: 0 var(--container-padding-x);
+}
+
+.stats-glass-card {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  background: rgba(251, 246, 236, 0.92);
+  border: 1px solid rgba(232, 135, 30, 0.25);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 20px;
+  box-shadow: 0 14px 36px rgba(31, 42, 68, 0.12);
+  padding: 28px 36px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.stat-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(232, 135, 30, 0.15), rgba(196, 87, 47, 0.15));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--saffron);
+  flex-shrink: 0;
+  border: 1px solid rgba(232, 135, 30, 0.25);
+}
+
+.stat-number {
+  font-family: var(--font-heading);
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--indigo);
+  margin-bottom: 4px;
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #666;
+  line-height: 1.3;
+}
+
+@media (max-width: 900px) {
+  .stats-glass-card {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 24px 20px;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-glass-card {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+/* 4. CULTURAL SECTION DIVIDERS & HEADINGS */
+.section-cultural-ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.ornament-line {
+  width: 44px;
+  height: 2px;
+  background: linear-gradient(to right, transparent, var(--saffron));
+}
+
+.ornament-line.right {
+  background: linear-gradient(to left, transparent, var(--saffron));
+}
+
+.ornament-symbol {
+  color: var(--saffron);
+  font-size: 1.1rem;
+}
+
+/* 5. CATEGORY CARDS (INDIAN ARCH STYLING & SHIMMER SWEEP) */
+.category-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.cat-card-modern {
+  position: relative;
+  background: var(--white);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(31, 42, 68, 0.08);
+  border: 1px solid rgba(232, 135, 30, 0.12);
+  transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 350ms cubic-bezier(0.22, 1, 0.36, 1);
+  display: flex;
+  flex-direction: column;
+}
+
+.cat-card-modern:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 44px rgba(31, 42, 68, 0.16);
+}
+
+/* Arch Shaped Media Wrapper */
+.cat-card-arch-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 20px 20px 0 0;
+}
+
+.cat-card-arch-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cat-card-modern:hover .cat-card-arch-media img {
+  transform: scale(1.08);
+}
+
+/* Shimmer Sweep Reflection */
+.cat-card-arch-media::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(60deg, transparent 40%, rgba(255, 255, 255, 0.35) 50%, transparent 60%);
+  transform: translateX(-100%) rotate(25deg);
+  pointer-events: none;
+  transition: none;
+}
+
+.cat-card-modern:hover .cat-card-arch-media::after {
+  animation: shimmerSweep 900ms ease forwards;
+}
+
+/* Floating Category Tag Badge */
+.cat-card-pill {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: rgba(31, 42, 68, 0.85);
+  backdrop-filter: blur(8px);
+  color: var(--white);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  z-index: 2;
+}
+
+.cat-card-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.cat-card-body h3 {
+  font-size: 1.35rem;
+  margin-bottom: 10px;
+  color: var(--indigo);
+  transition: color 200ms ease;
+}
+
+.cat-card-modern:hover .cat-card-body h3 {
+  color: var(--terracotta);
+}
+
+.cat-card-body p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  flex: 1;
+}
+
+.cat-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--terracotta);
+  transition: gap 200ms ease, color 200ms ease;
+}
+
+.cat-card-link svg {
+  transition: transform 200ms ease;
+}
+
+.cat-card-modern:hover .cat-card-link svg {
+  transform: translateX(4px);
+}
+
+@media (max-width: 1024px) {
+  .category-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .category-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 6. TOP STATES SHOWCASE CARDS */
+.states-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.state-card-modern {
+  position: relative;
+  background: var(--white);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(31, 42, 68, 0.08);
+  border: 1px solid rgba(232, 135, 30, 0.15);
+  display: flex;
+  flex-direction: column;
+  transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 350ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.state-card-modern:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 36px rgba(31, 42, 68, 0.15);
+}
+
+.state-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+}
+
+.state-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.state-card-modern:hover .state-media img {
+  transform: scale(1.08);
+}
+
+.state-media-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(20, 26, 42, 0.9) 0%, rgba(20, 26, 42, 0.35) 50%, transparent 100%);
+  z-index: 1;
+}
+
+.state-content-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 16px;
+  z-index: 2;
+  color: var(--white);
+}
+
+.state-tag-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  background: var(--saffron);
+  color: var(--indigo);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-radius: 12px;
+  margin-bottom: 6px;
+}
+
+.state-title {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 6px;
+}
+
+.state-desc-preview {
+  font-size: 0.84rem;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.88);
+  margin-bottom: 12px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.state-cta-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--saffron);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+@media (max-width: 1100px) {
+  .states-cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .states-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .states-cards-grid {
+    grid-template-columns: 1fr;
+  }
+  .state-media {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+/* 7. INTERACTIVE GALLERY FILTER STRIP */
+.gallery-filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+
+.gallery-filter-btn {
+  background: var(--white);
+  border: 1px solid rgba(31, 42, 68, 0.12);
+  color: var(--indigo);
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease, transform 200ms ease;
+}
+
+.gallery-filter-btn:hover {
+  border-color: var(--saffron);
+  color: var(--saffron-dark);
+  transform: translateY(-2px);
+}
+
+.gallery-filter-btn.is-active {
+  background: var(--saffron);
+  border-color: var(--saffron);
+  color: var(--indigo);
+  font-weight: 600;
+  box-shadow: 0 4px 14px rgba(232, 135, 30, 0.35);
+}
+
+/* 8. HIDDEN GEMS (MYSTERY DEEP INDIGO GLASS CARDS) */
+.hidden-gems-section {
+  background: linear-gradient(135deg, #151D30 0%, #1F2A44 100%);
+  color: var(--white);
+  position: relative;
+  overflow: hidden;
+}
+
+.hidden-gems-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: radial-gradient(rgba(232, 135, 30, 0.1) 1px, transparent 1px);
+  background-size: 32px 32px;
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.gems-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  position: relative;
+  z-index: 2;
+}
+
+.gem-card-modern {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-radius: 20px;
+  padding: 28px;
+  transition: transform 300ms ease, border-color 300ms ease, box-shadow 300ms ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.gem-card-modern:hover {
+  transform: translateY(-6px);
+  border-color: rgba(232, 135, 30, 0.5);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.3);
+}
+
+.gem-card-modern::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(to right, var(--saffron), var(--terracotta));
+  opacity: 0;
+  transition: opacity 300ms ease;
+}
+
+.gem-card-modern:hover::before {
+  opacity: 1;
+}
+
+.gem-icon-pin {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(232, 135, 30, 0.15);
+  color: var(--saffron);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  font-size: 1.2rem;
+  border: 1px solid rgba(232, 135, 30, 0.3);
+}
+
+.gem-state-tag {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--sand);
+  margin-bottom: 8px;
+}
+
+.gem-card-modern h3 {
+  font-size: 1.35rem;
+  color: var(--white);
+  margin-bottom: 12px;
+}
+
+.gem-card-modern p {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.82);
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .gems-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 9. CULTURAL QUOTE BANNER */
+.cultural-quote-banner {
+  background: var(--sand);
+  padding: 60px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.quote-lotus-icon {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 16px;
+  color: var(--terracotta);
+}
+
+.cultural-quote-banner blockquote {
+  font-family: var(--font-heading);
+  font-size: clamp(1.4rem, 3vw, 2.1rem);
+  font-style: italic;
+  color: var(--indigo);
+  max-width: 780px;
+  margin: 0 auto 14px;
+  line-height: 1.35;
+}
+
+.cultural-quote-banner cite {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-style: normal;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--terracotta);
+  font-weight: 600;
+}

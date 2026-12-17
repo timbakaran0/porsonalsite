@@ -303,7 +303,7 @@
     "home_popup_inquiry"
   );
 
-  // 8. Dynamic Blogs Loader (/blogs/blogs.json -> index.html & all-blogs.html)
+  // 8. Dynamic Blogs Loader (/blogs/blogs.json -> / & /all-blogs/)
   var homeBlogsEl = document.getElementById("homeBlogsList");
   var allBlogsEl = document.getElementById("allBlogsGrid");
 
@@ -314,7 +314,7 @@
   function buildAllBlogsCard(blog) {
     var link = document.createElement("a");
     link.className = "blog-card";
-    link.href = blog.blog_url || "/all-blogs.html";
+    link.href = blog.blog_url || "/all-blogs/";
 
     var imgWrap = document.createElement("div");
     imgWrap.className = "blog-card-img";
@@ -355,7 +355,7 @@
   function buildHomeBlogRow(blog) {
     var link = document.createElement("a");
     link.className = "card card-interactive";
-    link.href = blog.blog_url || "/all-blogs.html";
+    link.href = blog.blog_url || "/all-blogs/";
 
     var strong = document.createElement("strong");
     strong.textContent = blog.title || "Untitled Article";
